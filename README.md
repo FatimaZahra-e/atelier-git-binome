@@ -1,3 +1,3 @@
-# Atelier Git en binome 
-Membres : Nom A et Nom B
-Membres : Nom A et Nom B
+# Atelier Git en binôme
+
+Membres : Fatima Zahra et Siham Yachou
